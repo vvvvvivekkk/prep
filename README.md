@@ -8,6 +8,15 @@ Numbers quoted (accuracy, test counts, benchmark results) come from the repos th
 
 ---
 
+## 📬 Applications & interview prep
+
+- **[applications.md](applications.md)** — every internship / TEEP lab application: status, date, contact, which resume was sent, and what to revise if they reply.
+- **[resumes/](resumes/)** — the tailored resume versions sent: `VisionRobotics` (drones, robotics, CV), `VisionManufacturing` (defect inspection, smart manufacturing), `AI_LLM` (LLMs, RAG, agents).
+
+When a reply arrives: update the row's status in `applications.md`, check which resume that lab saw, then read the matching "Prep notes" row and the project brief under `projects/`.
+
+---
+
 ## ⭐ Tier 1: lead with these (deep write-ups)
 
 | Project | One line | Stack highlights |
