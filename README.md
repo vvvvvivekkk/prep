@@ -4,7 +4,7 @@ One file per GitHub project under [`projects/`](projects/), written from the act
 
 Numbers quoted (accuracy, test counts, benchmark results) come from the repos themselves. Where a repo has no results yet, the brief says so rather than guessing.
 
-**Coverage:** all 84 public repos. The 21 private repos weren't readable from here and aren't covered.
+**Coverage:** all 84 public repos in [`projects/`](projects/), and all 21 private repos in [`private/`](private/README.md) (client work, Varavox, IgniteXT).
 
 ---
 
