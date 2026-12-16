@@ -2,7 +2,9 @@
 
 Last updated: 2026-12-16 (Taiwan time)
 
-**Status key:** `SENT` = email/application sent · `SUBMITTED` = form submitted · `DRAFT` = in Gmail Drafts, not sent yet · `REPLIED` = got a human reply · `REJECTED` = said no · `INTERVIEW` = interview scheduled
+**12-16 note:** T9–T18, T24, T25 (status RESEND) were blocked by Gmail / hit Gmail's daily sending limit — resend from college email, spaced out. Sent ones include CV + grade memos (Sem 1–5; Sem 6 memo delayed, promised later).
+
+**Status key:** `RESEND` = blocked, must send again · `SENT` = email/application sent · `SUBMITTED` = form submitted · `DRAFT` = in Gmail Drafts, not sent yet · `REPLIED` = got a human reply · `REJECTED` = said no · `INTERVIEW` = interview scheduled
 
 **Resume key** (files in [`resumes/`](resumes/)):
 - **R-Robotics** = `Vivek_Reddy_Resume_VisionRobotics.pdf` (drones, robotics, computer vision first)
@@ -25,23 +27,23 @@ When someone replies: change the status, add the date, and open the matching row
 | T6 | SENT | 12-16 | NYCU | Prof. Hsien-I Lin — sofin@nycu.edu.tw | Embodied Robotics | R-LLM | |
 | T7 | SENT | 12-16 | NTU | Prof. Ping-Lang Yen — plyen@ntu.edu.tw | AI Robotics, Mechatronic Control | R-LLM | |
 | T8 | SENT | 12-16 | NYCU | Prof. Ching-Chun Huang — chingchun@nycu.edu.tw | AI for Autonomous Vehicles, Robotics, CV | R-LLM | |
-| T9 | DRAFT | 12-16 | NTUST | Prof. Lin — potinglin@mail.ntust.edu.tw | Robotics, AI, Vision-Language-Action (VLA) | R-Robotics | |
-| T10 | DRAFT | 12-16 | Feng Chia | Prof. Tsai — ahtsai@fcu.edu.tw | Smart UAV + Edge AI | R-Robotics | |
-| T11 | DRAFT | 12-16 | YunTech | Prof. Lee — chaoyang@yuntech.edu.tw | Talk to Your Drone (ChatGPT flight system) | R-Robotics | |
-| T12 | DRAFT | 12-16 | NTUST | Prof. Leu — jsleu@mail.ntust.edu.tw | Digital Twin in Agriculture, Agentic AI | R-Robotics | |
-| T13 | DRAFT | 12-16 | NTNU | Prof. Hsu — jhsu@ntnu.edu.tw | Human Action Recognition, Mobile Robots | R-Robotics | |
-| T14 | DRAFT | 12-16 | Chang Gung | Dr. Baghban — hojjat.baghban@cgu.edu.tw | LLMs / Edge AI | R-LLM | |
-| T15 | DRAFT | 12-16 | Tamkang | Prof. Jeong — 167030@o365.tku.edu.tw | Humanoid Robot Motion with Deep RL | R-Robotics | |
-| T16 | DRAFT | 12-16 | STUST | Prof. Wang — sunhur0315@stust.edu.tw | Edge AI chip + vision module + robotic arm | R-Mfg | |
-| T17 | DRAFT | 12-16 | Feng Chia | Prof. Chiu — michaelchiu2000@gmail.com | Autonomous Vehicle, ADAS, VLM | R-Robotics | |
-| T18 | DRAFT | 12-16 | **CCU** | Prof. Chih-Yi Chiu — cychiu@ccu.edu.tw | AI, Information Retrieval | R-LLM | Your university — you can visit his office |
-| T19 | DRAFT | 12-16 | **NTHU** | Prof. Lin (EE) — cwlin@ee.nthu.edu.tw | Deep Learning for IC Fabrication & CV (prog 2091) | R-Mfg | |
-| T20 | DRAFT | 12-16 | **NCHU** | Prof. Ching — tsching@nchu.edu.tw | Biosensors, Instrumentation, AIoT (prog 2130) | R-Robotics | |
-| T21 | DRAFT | 12-16 | **CCU** | Prof. Lie (EE) — ieewnl@ccu.edu.tw | AI for SDGs, Gerontechnology, Health Care (prog 1954) | R-Robotics | Your university |
-| T22 | DRAFT | 12-16 | Chang Gung | Prof. Sahoo — pksahoo@mail.cgu.edu.tw | LLMs in Medical Image Analysis (prog 1950) | R-LLM | **Wants grades from high school onward + transcript** (email says they'll follow) |
-| T23 | DRAFT | 12-16 | Feng Chia | Mr. Alam — taukir.alam007@gmail.com | AI, LLM, Precision Medicine (prog 1543) | R-LLM | |
-| T24 | DRAFT | 12-16 | Ming Chi | Dr. Le — tuyennl@mail.mcut.edu.tw | AI Visual Inspection & Medical Image Enhancement (prog 2172) | R-Mfg | |
-| T25 | DRAFT | 12-16 | STUST | Prof. Yin — yinzx@stust.edu.tw | AI apps, HCI, Sports Tech (prog 1327) | R-Robotics | Subject had to be exactly "TEEP" |
+| T9 | RESEND | 12-16 | NTUST | Prof. Lin — potinglin@mail.ntust.edu.tw | Robotics, AI, Vision-Language-Action (VLA) | R-Robotics | |
+| T10 | RESEND | 12-16 | Feng Chia | Prof. Tsai — ahtsai@fcu.edu.tw | Smart UAV + Edge AI | R-Robotics | |
+| T11 | RESEND | 12-16 | YunTech | Prof. Lee — chaoyang@yuntech.edu.tw | Talk to Your Drone (ChatGPT flight system) | R-Robotics | |
+| T12 | RESEND | 12-16 | NTUST | Prof. Leu — jsleu@mail.ntust.edu.tw | Digital Twin in Agriculture, Agentic AI | R-Robotics | |
+| T13 | RESEND | 12-16 | NTNU | Prof. Hsu — jhsu@ntnu.edu.tw | Human Action Recognition, Mobile Robots | R-Robotics | |
+| T14 | RESEND | 12-16 | Chang Gung | Dr. Baghban — hojjat.baghban@cgu.edu.tw | LLMs / Edge AI | R-LLM | |
+| T15 | RESEND | 12-16 | Tamkang | Prof. Jeong — 167030@o365.tku.edu.tw | Humanoid Robot Motion with Deep RL | R-Robotics | |
+| T16 | RESEND | 12-16 | STUST | Prof. Wang — sunhur0315@stust.edu.tw | Edge AI chip + vision module + robotic arm | R-Mfg | |
+| T17 | RESEND | 12-16 | Feng Chia | Prof. Chiu — michaelchiu2000@gmail.com | Autonomous Vehicle, ADAS, VLM | R-Robotics | |
+| T18 | RESEND | 12-16 | **CCU** | Prof. Chih-Yi Chiu — cychiu@ccu.edu.tw | AI, Information Retrieval | R-LLM | Your university — you can visit his office |
+| T19 | SENT | 12-16 | **NTHU** | Prof. Lin (EE) — cwlin@ee.nthu.edu.tw | Deep Learning for IC Fabrication & CV (prog 2091) | R-Mfg | |
+| T20 | SENT | 12-16 | **NCHU** | Prof. Ching — tsching@nchu.edu.tw | Biosensors, Instrumentation, AIoT (prog 2130) | R-Robotics | |
+| T21 | SENT | 12-16 | **CCU** | Prof. Lie (EE) — ieewnl@ccu.edu.tw | AI for SDGs, Gerontechnology, Health Care (prog 1954) | R-Robotics | Your university |
+| T22 | SENT | 12-16 | Chang Gung | Prof. Sahoo — pksahoo@mail.cgu.edu.tw | LLMs in Medical Image Analysis (prog 1950) | R-LLM | **Wants grades from high school onward + transcript** (email says they'll follow) |
+| T23 | SENT | 12-16 | Feng Chia | Mr. Alam — taukir.alam007@gmail.com | AI, LLM, Precision Medicine (prog 1543) | R-LLM | |
+| T24 | RESEND | 12-16 | Ming Chi | Dr. Le — tuyennl@mail.mcut.edu.tw | AI Visual Inspection & Medical Image Enhancement (prog 2172) | R-Mfg | |
+| T25 | RESEND | 12-16 | STUST | Prof. Yin — yinzx@stust.edu.tw | AI apps, HCI, Sports Tech (prog 1327) | R-Robotics | Subject had to be exactly "TEEP" |
 
 **Skipped (not a fit):** NTHU 1563 (excludes students already studying in Taiwan), NCHU 1815 and NCKU 2077 (chemistry), Da-Yeh 1632 (needs CAD), Ming Chi 2044 (needs 3D design).
 
