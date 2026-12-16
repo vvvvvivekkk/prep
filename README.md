@@ -10,7 +10,7 @@ Numbers quoted (accuracy, test counts, benchmark results) come from the repos th
 
 ## 📬 Applications & interview prep
 
-- **[interview-prep.md](interview-prep.md)** — project status check, your intro (30s/60s/2min), project pitches with numbers, 20 HR questions with answers, technical Q&A, questions to ask, interview-day checklist.
+- **[Interview_Prep_Vivek_Reddy.pdf](Interview_Prep_Vivek_Reddy.pdf)** — project status check, your intro (30s/60s/2min), project pitches with numbers, 20 HR questions with answers, technical Q&A, questions to ask, interview-day checklist.
 - **[applications.md](applications.md)** — every internship / TEEP lab application: status, date, contact, which resume was sent, and what to revise if they reply.
 - **[resumes/](resumes/)** — the tailored resume versions sent: `VisionRobotics` (drones, robotics, CV), `VisionManufacturing` (defect inspection, smart manufacturing), `AI_LLM` (LLMs, RAG, agents).
 
