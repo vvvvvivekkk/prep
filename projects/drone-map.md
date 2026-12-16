@@ -1,6 +1,6 @@
 # DRONE-MAP (SkyMap) — "Google Maps for delivery drones"
 
-**Repo:** [vvvvvivekkk/DRONE-MAP](https://github.com/vvvvvivekkk/DRONE-MAP) · **Licence:** Apache-2.0 (code) · **Status (Dec 2026):** working CPU-verified prototype; GPU training next · **Context:** major project (Review 1 deck in `docs/reviews/`) · **Siblings:** [agri-sync](agri-sync.md), [weed detection](weed-detection-for-crops.md), [UAV](uav-tello-face-recognition.md) · **Tier:** ⭐ Flagship — robotics / applied CV
+**Repo:** [vvvvvivekkk/DRONE-MAP](https://github.com/vvvvvivekkk/DRONE-MAP) · **Licence:** Apache-2.0 (code) · **Status (15 Dec 2026):** working prototype with first real-data results (GPU-trained) · **Context:** major project (Review 1 deck in `docs/reviews/`) · **Siblings:** [agri-sync](agri-sync.md), [weed detection](weed-detection-for-crops.md), [UAV](uav-tello-face-recognition.md) · **Tier:** ⭐ Flagship — robotics / applied CV
 
 ## Intro
 SkyMap answers the three questions a delivery drone faces on every flight: **which way do I fly** (3D voxel city map + 3D A* planner), **what's in front of me** (a 9-class camera detector) and **what do I do about it** (a mission loop that re-plans around birds and drones, finds a safe rooftop spot, drops the parcel and flies home). It trains its detector mostly on free, perfectly labelled synthetic Indian city scenes, completed with real public drone datasets.
@@ -34,6 +34,8 @@ Resumable pipeline stages (`train_gpu.bat`, `scripts/pipeline.py`):
 Also: `autolabel_video.py` pre-labels your own drone footage for correction in CVAT/Label Studio.
 
 ## Results so far
+- **Real-data detection (Review 1, slide 11, 15 Dec 2026):** on 548 real VisDrone validation photos, mAP50 **0.33** with the proposed method (synthetic + real + teacher label-fill) vs **0.22** synthetic-only; per class: vehicles 0.77, people 0.52 (synthetic-only people: 0.03). Real-only and synthetic+real baselines still TBD for Review 2.
+- **Missions (3 simulated 300 m cities):** oracle vision 3/3 delivered, closest gap 4.0 m, 13 re-plans; pilot model (5 epochs) 1/1, gap 8.3 m, 26 re-plans; proposed model 1/1, gap 7.2 m, 22 re-plans.
 - Synthetic generator: 9 classes, ~24 images/s on 2 CPU cores.
 - Planner: 3D route through a 300 m city in ~3 s.
 - Missions with perfect vision: 3/3 seeds delivered and returned, 0 collisions, closest bird 4–8.5 m.
@@ -46,7 +48,7 @@ Also: `autolabel_video.py` pre-labels your own drone footage for correction in C
 - Product thinking (`docs/PRODUCT.md`, `PITCH.md`, roadmap) and attention to dataset licences.
 
 ## Limitations
-- No GPU-trained model or mAP numbers yet; the headline perception result is still pending.
+- Real-only and synthetic+real baselines not run yet (needed to prove the method beats simply using real data); only 1 mission seed for the trained models.
 - Simulated missions only; no real flight with the planner. The MAVLink bridge is untested on hardware.
 - Synthetic-to-real gap not yet quantified.
 - Many Windows `.bat`/`.ps1` helper scripts clutter the root; move them into `scripts/windows/`.
