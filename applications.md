@@ -115,3 +115,23 @@ Booths worth visiting: Foxconn, Pegatron, Qisda, Keyence, iKala, Omnichat, Titan
 Next: once accepted, message each one ("happy to connect, would love to meet at the 9 Jan fair / learn about intern roles").
 
 | C14 | Codeyoung (LinkedIn Easy Apply 4502128537) | Online Python Mentor, UK shift 5:30–10:30 PM, 6 days/wk, remote part-time | AI_LLM resume | SUBMITTED Dec 17 |
+
+## Online tutor / trainer applications (Dec 17, LinkedIn Easy Apply, Python_Tutor resume)
+Standard answers: expected CTC ₹3,00,000/yr, current 0, notice 0 days, experience 1 yr.
+
+| # | Company | Role | Status |
+|---|---|---|---|
+| O1 | Codeyoung | Online Python Mentor (UK shift) | SUBMITTED — viewed by employer |
+| O2 | eDataBae | Live Online Instructor – DS/GenAI | SUBMITTED |
+| O3 | Cinergy Technology | AI/ML Trainers & Technical Instructors | SUBMITTED |
+| O4 | Cinergy Technology | Generative AI / Agentic AI Technical Trainer | SUBMITTED |
+| O5 | CreateNLearn | Teacher – Online (Outschool classes) | SUBMITTED |
+| O6 | HCL GUVI | Forward Deployed Engineering Mentor (part-time) | SUBMITTED |
+| O7 | Jobgether | Industry Mentor – AI/ML | SUBMITTED |
+| O8 | Simplilearn | Instructor – Agentic AI (part-time) | SUBMITTED |
+| O9 | Codeyoung | Online Coding Tutor – Scratch | SUBMITTED |
+| O10 | Codeyoung | Scratch Tutor | SUBMITTED |
+| O11 | SKILL INSTILL | Technical Trainer | SUBMITTED |
+| O12 | Moonpreneur | Robotics Instructor (US/UK) | SAVED — needs answer: night shift (10:30 PM–7:30 AM IST) OK? |
+| O13 | Sydon AI | AI Engineering Trainer (part-time) | SAVED — needs answer: teach 6:30 AM IST weekdays? + intro video required |
+| — | LINC Education | Part-time Faculty DS | SKIPPED — requires Master's degree |
