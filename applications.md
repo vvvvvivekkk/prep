@@ -132,6 +132,6 @@ Standard answers: expected CTC ₹3,00,000/yr, current 0, notice 0 days, experie
 | O9 | Codeyoung | Online Coding Tutor – Scratch | SUBMITTED |
 | O10 | Codeyoung | Scratch Tutor | SUBMITTED |
 | O11 | SKILL INSTILL | Technical Trainer | SUBMITTED |
-| O12 | Moonpreneur | Robotics Instructor (US/UK) | SAVED — needs answer: night shift (10:30 PM–7:30 AM IST) OK? |
-| O13 | Sydon AI | AI Engineering Trainer (part-time) | SAVED — needs answer: teach 6:30 AM IST weekdays? + intro video required |
+| O12 | Moonpreneur | Robotics Instructor (US/UK), night shift | SUBMITTED |
+| O13 | Sydon AI | AI Engineering Trainer (part-time, ₹2500/session, 6:30 AM IST) | SUBMITTED — they will ask for a 3–5 min English video explaining one technical idea |
 | — | LINC Education | Part-time Faculty DS | SKIPPED — requires Master's degree |
