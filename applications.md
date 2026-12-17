@@ -166,3 +166,22 @@ Standard answers: expected ₹3,00,000/yr, current CTC 0, notice 0, overall expe
 | F-8 | Digitals AI | GenAI Engineer – Freshers 2026/27 | Hyderabad | SKIPPED by script — retry manually |
 
 Leads file from research helper: `fresher_leads.md` (115 openings, career pages + portals; many need checking that they're still open).
+
+## Research internship + MS advisor emails (college mail 23eg106c04@anurag.edu.in) — Dec 17
+Email = research intern request + Fall 2027 MS interest; CV (matched) + grade memos Sem 1–5; references: Dr. M. Trupthi, Mr. Dora Reddy Ragula. Template: `ms_advisor_email_template.md`.
+
+| # | Date | Institution | Professor — email | Topic | CV | Status |
+|---|---|---|---|---|---|---|
+| L1 | 12-17 | CCU CSIE | Asst. Prof. Tsung-Wei Chiang — twchiang@ccu.edu.tw | AI perception for UAV imagery | VisionRobotics | SENT (on campus — can visit) |
+| L2 | 12-17 | CCU ME | Asst. Prof. Ayush Pratap — ayushpratap@ccu.edu.tw | Physical AI / embodied | VisionRobotics | SENT (on campus) |
+| L3 | 12-17 | CCU CSIE | Prof. Van-Linh Nguyen — nvlinh@cs.ccu.edu.tw | CV, LLMs, UAV security | VisionRobotics | SENT (on campus) |
+| L4 | 12-17 | CCU EE | Prof. Jui-Chiu Chiang — rachel@ccu.edu.tw | LiDAR-camera fusion, 3D vision | VisionRobotics | SENT (on campus) |
+| L5 | 12-17 | CCU ME | Prof. Hsu-Chih Huang — hchuang@ccu.edu.tw | Intelligent robotics, embedded AI | VisionRobotics | SENT (on campus) |
+| L6 | 12-17 | CCU AI center | Prof. Pao-Ann Hsiung — pahsiung@gmail.com | Edge AI on drones | VisionRobotics | SENT (on campus) |
+| L7 | 12-17 | Academia Sinica IIS | Dr. Chien-Yao Wang + Dr. Mark Liao — kinyiu@, liao@iis.sinica.edu.tw | YOLO, world models | VisionRobotics | SENT |
+| L8 | 12-17 | Academia Sinica IIS | Dr. Yun-Hsuan Lien — sophialien@as.edu.tw | Robot learning (LeRobot) | VisionRobotics | SENT |
+| L9 | 12-17 | Academia Sinica IIS | Dr. Chuan-Ju Wang — jerewang@gmail.com | Agentic LLMs | AI_LLM | SENT |
+| L10 | 12-17 | Academia Sinica IIS | Dr. Lun-Wei Ku — lwku@iis.sinica.edu.tw | Multimodal LLMs | AI_LLM | SENT |
+| L11 | 12-17 | Academia Sinica CITI | Dr. Ai-Chun Pang — acpang@citi.sinica.edu.tw | GenAI, multi-agent | AI_LLM | SENT |
+
+Queue: remaining ~85 labs in `taiwan_labs_leads.md` + MS advisor list `ms_advisors.md` (being built) — ~10–15/day from college mail.
