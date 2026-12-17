@@ -111,3 +111,78 @@ Fit tags: AIChip (accelerators/edge AI hardware), AISemi (AI for semiconductor m
 | 6 | CSIE (joint) | Tse-Yu Pan 潘則佑 | Joint-appointment faculty | MIIS Lab | Multimedia analysis, CV, HCI, XR | typan@mail.ntust.edu.tw | https://sites.google.com/view/ntust-miislab | "DanceLDM: latent-based diffusion model for dance generation and editing…" (Multimedia Systems 2026) | Vision | Lower priority |
 | 7 | ME (Control / Intelligent Systems & Robotics) | Chen-Ting Wen 溫振廷 | Assistant Professor | HRI / haptics lab | Human-robot interaction, haptic systems, ML, smart-material robots | chen.t.wen@mail.ntust.edu.tw | https://www.me.ntust.edu.tw/p/412-1005-2246.php?Lang=zh-tw | (No indexed 2024–26 title found — ask about current HRI projects) | Robotics | Young PI in the new "Intelligent Systems & Robotics" group |
 
+## 7. National Central University (NCU)
+
+| # | Dept | Name | Title | Lab | Research keywords | Email (official) | Lab / profile URL | Recent paper / project (for personalization) | Fit | Intl / notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | EE (Electronics) | Tsung-Han Tsai 蔡宗漢 | Professor | AI HW/SW & VLSI lab | AI hardware-software systems, CNN SoC accelerators, wafer-map defect classification | han@ee.ncu.edu.tw | https://www.ee.ncu.edu.tw/people/2 | "Wafer map defect classification using deep learning framework with data augmentation on imbalance datasets" (EURASIP JIVP 2025); "An SoC-based CNN accelerator for face recognition…" (2025) | AIChip, AISemi, Vision | ★ Covers both AI chips and AI-for-semiconductor |
+| 2 | EE (Electronics) | Chun-Lung Hsu 許鈞瓏 | Associate Professor (Director, Intelligent Chip & System Center) | Intelligent IC Design (IICD) Lab | SW/HW co-design of DL accelerator chips, GAI chip design, software-defined chiplet EDA | clhsu@ee.ncu.edu.tw | https://staff.ee.ncu.edu.tw/clhsu/Biography.pdf | "Flexible MAC Design for Sparse-Aware Deep Learning Accelerator" (2026 preprint) | AIChip | Ex-ITRI principal engineer |
+| 3 | EE (Electronics) | Jin-Fu Li 李進福 | Distinguished Professor | Memory / AI circuit lab | AI circuits & systems, CIM design & test, 3D memory | jfli@ee.ncu.edu.tw | https://www.ee.ncu.edu.tw/people/3 | "Hardware Trojan Design With Low Overhead and High Destructiveness for STT-MRAM-Based CIMs" (IEEE TCAD 2025) | AIChip, AISemi | |
+| 4 | EE (Electronics) | Yu-Hui Huang 黃郁惠 | Assistant Professor | Edge-AI vision lab | CV & deep learning, edge AI, model acceleration, hardware-aware design | yhhuang@ncu.edu.tw | https://www.ee.ncu.edu.tw/people/6 | (OpenAlex name collision — check Google Scholar for a 2025–26 title) | Vision, AIChip | Young PI → likely recruiting |
+| 5 | EE (Intelligent Systems) | Chien-Wu Lan 藍建武 | Assistant Professor | Intelligent robotics lab | Intelligent robot design, intelligent control, system integration | chienwulan@g.ncu.edu.tw | https://www.ee.ncu.edu.tw/people/21 | (No indexed 2024–26 title — ask about current robot projects) | Robotics | Young PI |
+| 6 | EE (Intelligent Systems) | Wen-June Wang 王文俊 | EE Chair Professor | Fuzzy control & robotics lab | Fuzzy control, robots, image processing | wjwang@ee.ncu.edu.tw | https://www.ee.ncu.edu.tw/people/14 | "Descriptor-Form-Based Optimum Control Design Approach for the Polynomial Fuzzy Model with Input Constraints" (IJFS 2024) | Robotics | Senior; lower priority |
+| 7 | CSIE | Ching-Han Chen 陳慶瀚 | Professor | Machine Intelligence & Automation Tech (MIAT) Lab | Embedded AI, FPGA YOLO accelerators, UAV testing, LLM multi-agent HW/SW co-design | pierre@g.ncu.edu.tw | https://www.csie.ncu.edu.tw/p/412-1013-1849.php | "Behavior-Oriented Online Testing Architecture for UAV Systems With CI–PI Evaluation" (IEEE Access 2026); NSTC projects on "FPGA YOLO inference accelerator" and an "LLM multi-agent HW/SW co-design automation platform" | AIChip, Robotics, LLM | ★ Drones + YOLO-on-FPGA + LLM agents — matches 3 of your projects |
+| 8 | CSIE | Kuo-Chin Fan 范國清 | Chair Professor | AI & Pattern Recognition Lab | CV, 3D object detection, binary NNs for edge, NAS | kcfan@csie.ncu.edu.tw | https://www.csie.ncu.edu.tw/p/412-1013-1849.php | "Weight Standardization Fractional Binary Neural Network for Image Recognition in Edge Computing" (Electronics 2026) | Vision, AIChip | |
+| 9 | CSIE | Richard Tzong-Han Tsai 蔡宗翰 | Professor | Intelligent Information Service R&D Lab | LLMs, LLM safety/retrieval, dialogue systems, biomedical NLP | thtsai@g.ncu.edu.tw | https://www.csie.ncu.edu.tw/p/412-1013-1849.php | "FORTRESS: Fast, Tuning-Free Retrieval Ensemble for Scalable LLM Safety" (TMLR 2025) | LLM | Retrieval + safety ≈ your verification-chain legal RAG |
+| 10 | CSIE | Hsiao-Kuang (Eric) Wu 吳曉光 | Distinguished Professor | Network / AI lab | AI, intelligent robots, drones, VR, digital twins | hsiao@csie.ncu.edu.tw | https://www.csie.ncu.edu.tw/p/412-1013-1849.php | "A Semantic Digital Twin Architecture for Smart Building Structural Health Monitoring…" (Electronics 2026) | Robotics | Listing explicitly includes 智慧機器人 / 無人機 |
+| 11 | Dept. / Inst. (SAGE, NCU) | Chih-Yang Lin 林智揚 | Professor | Computer Vision & Interactive Technology Lab | CV, deep learning, AOI (automatic optical inspection), adversarial robustness | andrewlin@ncu.edu.tw | https://sage.ncu.edu.tw/en/3/26/39/%E6%9E%97%E6%99%BA%E6%8F%9AChih-Yang-Lin-4508689 (from search snippet; page now 404 — reverify) | "ConSeisDiff: A conditional diffusion approach to mitigate synthetic-real disparities in seismic fault detection" (2025) | Vision, AISemi | Synthetic-vs-real gap = your synthetic drone data angle; AOI listed |
+
+## 8. National Sun Yat-sen University (NSYSU)
+
+(CSE emails are shown on the official page as "name AT cse.nsysu.edu.tw". Excluded: wc.lin@mail.nsysu.edu.tw. Note: Shu-Min Li and Shen-Fu Hsiao are marked "不收本屆碩/博士生" = NOT taking new MS/PhD students this year.)
+
+| # | Dept | Name | Title | Lab | Research keywords | Email (official) | Lab / profile URL | Recent paper / project (for personalization) | Fit | Intl / notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | CSE | Chun-Hung (Richard) Lin 林俊宏 | Professor | Network & Systems Lab (EC5018) | Drone long-range video, drone swarms, AI drone tracking, PX4 autopilot, AI agent systems, LLM/VLM decision-making | lin@cse.nsysu.edu.tw | https://cse.nsysu.edu.tw/p/412-1205-12529.php?Lang=zh-tw | (OpenAlex shows mostly ML-for-health papers; cite his listed areas: PX4 drone swarms + "AI 代理人系統" + LLM/VLM decision-making) | Robotics, LLM | ★★ Drones + AI agents + LLM — near-perfect overlap with your Tello/agent/MCP work |
+| 2 | CSE (SoC group) | Yun-Nan Chang 張雲南 | Associate Professor | Digital Silicon IP Design Lab | AI chip design, ML, image processing, SoC | ynchang@cse.nsysu.edu.tw | https://cse.nsysu.edu.tw/p/412-1205-12529.php?Lang=zh-tw | (Recent titles not indexed — ask about current AI-chip projects) | AIChip | |
+| 3 | CSE (SoC group) | Yang-Ming Yeh 葉陽明 | Assistant Professor | Visual Computing Lab | DNN accelerator architecture (ASIC/FPGA), CV | ymyeh@cse.nsysu.edu.tw | https://cse.nsysu.edu.tw/p/412-1205-12529.php?Lang=zh-tw | (New PI, NTU Electronics PhD — check Scholar) | AIChip, Vision | Young PI → likely recruiting |
+| 4 | CSE | Hui-Fang Yang 楊惠芳 | Associate Professor | Visual AI Lab (EC5016-2) | CV, deep learning, medical image analysis | hfyang@cse.nsysu.edu.tw | https://cse.nsysu.edu.tw/p/412-1205-12529.php?Lang=zh-tw | (OpenAlex collision — check Scholar) | Vision | Texas A&M PhD |
+| 5 | EE / Inst. IC Design | Tong-Yu Hsieh 謝東佑 | Distinguished Professor | Testable & Reliable Systems Lab | CNN accelerator reliability, error tolerance for YOLO, yield improvement | tyhsieh@mail.ee.nsysu.edu.tw | https://iicd.nsysu.edu.tw/p/404-1355-321795.php?Lang=en | "A 3-nm Aging Delay Characterization and Timing Error Resilience Framework for CNN Accelerators" (IEEE TCAS-I 2026) | AIChip, AISemi | YOLO + chip reliability |
+| 6 | Inst. IC Design | Aman Sinha | Contract Assistant Professor | System Co-Design Lab | HW–SW co-design, memory-centric & heterogeneous architectures | amansinha@mail.nsysu.edu.tw | https://iicd.nsysu.edu.tw/p/404-1355-321795.php?Lang=en | (Check Scholar) | AIChip | Indian-origin PI → easy communication, likely to welcome Indian students |
+| 7 | CSE / Inst. IC Design | Shu-Min (Katherine) Li 李淑敏 | Professor | EDA & Test Lab | AI-driven wafer / automotive test, RL for EDA | smli@cse.nsysu.edu.tw | https://iicd.nsysu.edu.tw/p/404-1355-321795.php?Lang=en | "Security-oriented printed-circuit-board routing with deep reinforcement learning" (Integration 2025) | AISemi | ⚠ CSE page says not accepting MS/PhD students this cycle — low priority |
+
+## 9. National Taipei University of Technology (NTUT / Taipei Tech)
+
+(Excluded: hendri@mail.ntut.edu.tw. NTUT EE/ME AI-chip faculty not yet covered.)
+
+| # | Dept | Name | Title | Lab | Research keywords | Email (official) | Lab / profile URL | Recent paper / project (for personalization) | Fit | Intl / notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | CSIE | Huei-Yung Lin 林惠勇 | Professor | Computer Vision / robot vision lab | CV, robotics, vision-based UAV localization, LLM-guided navigation | lin@ntut.edu.tw (also shown: hueiyung.tp@gmail.com) | https://csie.ntut.edu.tw/p/426-1070-48.php?Lang=en | "Vision-Based UAV Localization by Aerial and Satellite Image Matching" (IEEE Access 2026); "STG-Nav: Incorporating STG with LLM-based semantic reasoning for zero-shot object goal navigation" (ESWA 2026) | Robotics, Vision, LLM | ★★ Formerly at CCU — you can mention your CCU exchange; drones + LLM navigation |
+| 2 | EE / Program in AI Technology | Kuan-Ting Lai 賴冠廷 | Professor | AI / CV lab (Complex Bldg 403) | CV, object detection in extreme weather, legal RAG, lightweight CNNs for edge | ktlai@ntut.edu.tw | https://ifirst.ntut.edu.tw/p/16-1130-136371.php?Lang=en | "LawRAG: Indonesian legal document retrieval-augmented generation with specialized chunking and reranking strategies" (2026); "XWOD: A Real-World Benchmark for Object Detection under Extreme Weather Conditions" (2026) | LLM, Vision | ★★ Has a legal-RAG paper = your legal AI project; listed in NTUT international (iFirst) AI program |
+| 3 | CSIE | Yen-Lin Chen 陳彥霖 | Professor | Intelligent Image Analytics / Embedded Vision lab | Embedded vision, LiDAR-camera BEV/occupancy, autonomous-vehicle perception | ylchen@ntut.edu.tw | https://csie.ntut.edu.tw/p/426-1070-48.php?Lang=en | "High-Fidelity 3-D Occupancy and BEV Generation via Semantic Uncertainty Reduction and Cross-Modal LiDAR–Camera Alignment" (IEEE Sensors Lett. 2026) | Vision, Robotics | |
+| 4 | Vehicle Eng. / Program in AI Technology | Hsin-Han Chiang 江欣翰 | Associate Professor | Intelligent control lab | Intelligent control systems, AI, IoT, deep learning, vehicles | hsinhan@ntut.edu.tw | https://ifirst.ntut.edu.tw/p/16-1130-136371.php?Lang=en | (Recent titles not indexed — ask about autonomous-vehicle/robot control projects) | Robotics | International (iFirst) program faculty |
+| 5 | Grad. Inst. Automation Technology | Wen-Hui Chen 陳文輝 | Professor | AI / data-science lab (Complex 801B-2) | AI, ML, deep learning, data science (automation) | whchen@ntut.edu.tw | https://giat.ntut.edu.tw/p/412-1066-12634.php?Lang=en | (OpenAlex collision — check Scholar) | Vision | Lower priority |
+
+---
+## Summary
+
+Count per university (95 total): NTU 17 · NTHU 14 · NYCU 15 · NCKU 11 · NCHU 8 · NTUST 7 · NCU 11 · NSYSU 7 · NTUT 5 · CCU 0 (skipped per request).
+
+Gaps: NCHU CSE, NTUST EE, NTUT EE/ME, NSYSU ME faculty pages are JS-rendered and were not covered. Rows marked "—" have no verified email.
+
+### 25 strongest matches (send first)
+1. Ming-Der Yang — NCHU Civil/UAV (mdyang@dragon.nchu.edu.tw): UAV crop anomaly detection + agricultural RAG
+2. Yen-Chen Liu — NCKU ME (yliu@mail.ncku.edu.tw): agri robots + VLMs, multi-UAV; has advertised openings abroad
+3. Jiun-In Guo — NYCU IEE (jiguo@nycu.edu.tw): tiny-object YOLO in UAV imagery, NPU/SoC, AOI; joint professor at CCU
+4. Huei-Yung Lin — NTUT CSIE (lin@ntut.edu.tw): UAV localization + LLM navigation; formerly at CCU
+5. Chun-Hung Lin — NSYSU CSE (lin@cse.nsysu.edu.tw): PX4 drone swarms + AI agents + LLM/VLM
+6. Ching-Han Chen — NCU CSIE (pierre@g.ncu.edu.tw): UAV testing, FPGA YOLO, LLM multi-agent HW/SW co-design
+7. Chia-Heng Tu — NCKU CSIE (chiaheng@ncku.edu.tw): LLM agents for porting models to NPUs
+8. Kuan-Ting Lai — NTUT EE/AI (ktlai@ntut.edu.tw): LawRAG (legal RAG) + object detection
+9. Teng-Hu Cheng — NYCU ME (tenghu@nycu.edu.tw): UAV control lab
+10. Shao-Yi Chien — NTU GIEE (sychien@ntu.edu.tw): visual-odometry accelerators for edge (drones + AI chips)
+11. Chun-Yi Lee — NTU CSIE (cylee@csie.ntu.edu.tw): robotics, sim-to-real, digital twins
+12. Winston Hsu — NTU CSIE (whsu@ntu.edu.tw): physical/embodied AI, VLMs
+13. Tsung-Han Tsai — NCU EE (han@ee.ncu.edu.tw): CNN accelerators + wafer-map defect classification
+14. Kai-Chiang Wu — NYCU CS (kcw@cs.nycu.edu.tw): AI for wafer test + efficient DL
+15. Chao-Tsung Huang — NTHU EE (chaotsung@ee.nthu.edu.tw): small-object-detection CNN processor
+16. Tsung-Tai Yeh — NYCU CS (ttyeh@cs.nycu.edu.tw): RISC-V edge AI for low-bit LLMs; homepage invites CVs
+17. Woei-Leong Chan — NCKU Aero (woeileong_chan@gs.ncku.edu.tw): micro air vehicles, tiny-object ranging; very intl-friendly
+18. Chen-Fu Chien — NTHU IEEM (cfchien@mx.nthu.edu.tw): AI for semiconductor manufacturing (ex-TSMC)
+19. Fan-Tien Cheng — NCKU (chengft@mail.ncku.edu.tw): automatic virtual metrology / AI yield
+20. Yi-Shin Chen — NTHU CS (yishin@cs.nthu.edu.tw): legal-concept NLP + knowledge graphs
+21. Yun-Nung Chen — NTU CSIE (yvchen@csie.ntu.edu.tw): LLM agents + robot action reflection
+22. Han-Pang Huang — NTU ME (hanpang@ntu.edu.tw): LLM-based robot cognition, humanoids
+23. Tian-Sheuan Chang — NYCU IEE (tschang@nycu.edu.tw): edge LLM accelerators
+24. Chun-Liang Lin — NCHU EE (chunlin@dragon.nchu.edu.tw): UAV swarm control
+25. Shang-Hong Lai — NTHU CS (lai@cs.nthu.edu.tw): defect recognition / anomaly detection (CV for semiconductor AOI)
