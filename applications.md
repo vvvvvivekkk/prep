@@ -147,3 +147,6 @@ Standard answers: expected CTC ₹3,00,000/yr, current 0, notice 0 days, experie
 | micro1 — AI training, Software Engineer (Python), remote, $50–100/hr, ~15 h/wk | Good | Needs a micro1 account + AI interview — Vivek to sign up at jobs.micro1.ai |
 | CM Syndicate — Data Analytics Trainer, Andheri Mumbai, freshers OK | On-site Mumbai | Location |
 | AI/ML trainer posts (Mumbai/Noida offline, 3–5+ yrs, PG degree) | Weak | Experience/location |
+
+**WhatsApp channels followed (Dec 17):** Jobs & Internships – by Hiten Lulla (82K) · Jobs and Internships (69K) · Internship updates (5.8K) · Remote – Freelance/Contract/Full-time IT Jobs (81K) · Remote Jobs (27K)
+(Already following before: Let's Code, ApexGrid Technologies, Krishan Kumar – Jobs & Internships Updates, Tricky man, TAKEITEASY ENGINEERS)
