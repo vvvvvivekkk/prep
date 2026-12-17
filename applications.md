@@ -150,3 +150,19 @@ Standard answers: expected CTC ₹3,00,000/yr, current 0, notice 0 days, experie
 
 **WhatsApp channels followed (Dec 17):** Jobs & Internships – by Hiten Lulla (82K) · Jobs and Internships (69K) · Internship updates (5.8K) · Remote – Freelance/Contract/Full-time IT Jobs (81K) · Remote Jobs (27K)
 (Already following before: Let's Code, ApexGrid Technologies, Krishan Kumar – Jobs & Internships Updates, Tricky man, TAKEITEASY ENGINEERS)
+
+## Fresher jobs (LinkedIn Easy Apply, AI_LLM resume) — Dec 17
+Standard answers: expected ₹3,00,000/yr, current CTC 0, notice 0, overall experience 1 yr; skill yes/no questions answered by hand from real projects (e.g. LangChain = No).
+
+| # | Company | Role | Location | Status |
+|---|---|---|---|---|
+| F-1 | (AI Agent Developer listing) | AI Agent Developer | — | SUBMITTED (check LinkedIn "Applied" tab for exact company) |
+| F-2 | JuiceLabs AI | Junior AI Engineer – Backend Python | Bengaluru | SUBMITTED |
+| F-3 | Jobgether | Associate – GenAI Engineer | Remote | SUBMITTED |
+| F-4 | Gabeo.ai | Machine Learning Engineer | Remote | SUBMITTED |
+| F-5 | Data Eminence | Generative AI Engineer | Remote | SUBMITTED |
+| F-6 | Evalueserve | Gen AI Analyst | Bengaluru | SUBMITTED |
+| F-7 | Nielsen | AI/ML Data Scientist I | Bengaluru | SAVED — needs OK to tick privacy consent |
+| F-8 | Digitals AI | GenAI Engineer – Freshers 2026/27 | Hyderabad | SKIPPED by script — retry manually |
+
+Leads file from research helper: `fresher_leads.md` (115 openings, career pages + portals; many need checking that they're still open).
