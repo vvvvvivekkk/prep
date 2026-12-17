@@ -135,3 +135,15 @@ Standard answers: expected CTC ₹3,00,000/yr, current 0, notice 0 days, experie
 | O12 | Moonpreneur | Robotics Instructor (US/UK), night shift | SUBMITTED |
 | O13 | Sydon AI | AI Engineering Trainer (part-time, ₹2500/session, 6:30 AM IST) | SUBMITTED — they will ask for a 3–5 min English video explaining one technical idea |
 | — | LINC Education | Part-time Faculty DS | SKIPPED — requires Master's degree |
+
+## Job/training groups joined (Dec 17) — check these for trainer & tutor posts
+**Facebook (joined):** Freelancer Trainers · FREELANCE TRAINERS · All India Trainers group · CORPORATE TRAINERS OF INDIA · Skilled Trainers Network India · Freelance Tutors/Trainers · FreeLance Trainers and Developers India · Freelance-Contract Jobs India · AI Trainer Jobs & Freelance Projects · Group of Indian Trainers · Python freelancer, trainers, corporate trainers and jobs · AI Experts & Trainers · Python Jobs ad Walk Ins · Find Online Tutors and Online Tutoring Jobs* · I am an Online Tutor · Online Tutors Worldwide · Online Tutoring Jobs · Tutoring for kids! · Online Tutoring · Teach English ESL jobs in Taiwan
+(*asks you to agree to group rules before you can post — not accepted yet)
+**LinkedIn (join requested):** Freelance Trainers, Consultants and Advisors (38K) · Freelance Trainers India (19.6K) · Freelance Trainers Factory (7.6K) · All India Freelance Trainer's AWS/JAVA/AI (4.8K)
+
+### Leads found in posts (not applied)
+| Lead | Fit | Why not yet |
+|---|---|---|
+| micro1 — AI training, Software Engineer (Python), remote, $50–100/hr, ~15 h/wk | Good | Needs a micro1 account + AI interview — Vivek to sign up at jobs.micro1.ai |
+| CM Syndicate — Data Analytics Trainer, Andheri Mumbai, freshers OK | On-site Mumbai | Location |
+| AI/ML trainer posts (Mumbai/Noida offline, 3–5+ yrs, PG degree) | Weak | Experience/location |
