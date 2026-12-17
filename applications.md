@@ -162,7 +162,7 @@ Standard answers: expected ₹3,00,000/yr, current CTC 0, notice 0, overall expe
 | F-4 | Gabeo.ai | Machine Learning Engineer | Remote | SUBMITTED |
 | F-5 | Data Eminence | Generative AI Engineer | Remote | SUBMITTED |
 | F-6 | Evalueserve | Gen AI Analyst | Bengaluru | SUBMITTED |
-| F-7 | Nielsen | AI/ML Data Scientist I | Bengaluru | SAVED — needs OK to tick privacy consent |
+| F-7 | Nielsen | AI/ML Data Scientist I | Bengaluru | SUBMITTED (required privacy consent only; talent-community consent left unticked) |
 | F-8 | Digitals AI | GenAI Engineer – Freshers 2026/27 | Hyderabad | SKIPPED by script — retry manually |
 
 Leads file from research helper: `fresher_leads.md` (115 openings, career pages + portals; many need checking that they're still open).
