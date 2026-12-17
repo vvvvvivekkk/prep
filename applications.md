@@ -94,7 +94,7 @@ Every lab will ask about your projects. Re-read your interview-prep PDFs and the
 
 ## Startup fair & AI-startup outreach (Dec 17, 2026)
 
-**2027 Yourator Career Fair** — Sat 9 Jan 2027, 10:00–17:00, Taipei Expo Park Zhengyan Pavilion (Yuanshan MRT Exit 1). Free; register at yourator.co/events/2027-Yourator-careerfair (not registered yet).
+**2027 Yourator Career Fair** — Sat 9 Jan 2027, 10:00–17:00, Taipei Expo Park Zhengyan Pavilion (Yuanshan MRT Exit 1). Free. Registration form filled Dec 17 (free ticket, Gmail); Vivek to set password + submit.
 Booths worth visiting: Foxconn, Pegatron, Qisda, Keyence, iKala, Omnichat, Titansoft, Gaia, PCS, Space Venture. Online-only: Ai3, Profet AI, GliaCloud, OakMega.
 
 | # | Company | Person | Role | Note? | Status |
@@ -113,3 +113,5 @@ Booths worth visiting: Foxconn, Pegatron, Qisda, Keyence, iKala, Omnichat, Titan
 | F12 | GliaCloud | Kissie Laviste | BD Intern (international) | No | Pending |
 
 Next: once accepted, message each one ("happy to connect, would love to meet at the 9 Jan fair / learn about intern roles").
+
+| C14 | Codeyoung (LinkedIn Easy Apply 4502128537) | Online Python Mentor, UK shift 5:30–10:30 PM, 6 days/wk, remote part-time | AI_LLM resume | SUBMITTED Dec 17 |
