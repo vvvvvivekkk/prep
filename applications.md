@@ -185,3 +185,21 @@ Email = research intern request + Fall 2027 MS interest; CV (matched) + grade me
 | L11 | 12-17 | Academia Sinica CITI | Dr. Ai-Chun Pang — acpang@citi.sinica.edu.tw | GenAI, multi-agent | AI_LLM | SENT |
 
 Queue: remaining ~85 labs in `taiwan_labs_leads.md` + MS advisor list `ms_advisors.md` (being built) — ~10–15/day from college mail.
+
+## MS advisor emails — top universities (college mail) — Dec 17
+Email = "planning to apply to {Dept} MS at {Univ} for Fall 2027 — place in your lab?" + offer to start as research intern; CV (matched) + grade memos; refs: Dr. Trupthi, Dora Reddy. Source list: `ms_advisors.md`.
+
+| # | Univ | Dept | Professor — email | Topic | CV | Status |
+|---|---|---|---|---|---|---|
+| M1 | NTU | CSIE | Prof. Winston Hsu — whsu@ntu.edu.tw | Physical/embodied AI, VLMs | VisionRobotics | SENT 12-17 |
+| M2 | NTU | CSIE | Prof. Li-Chen Fu — lichen@csie.ntu.edu.tw | Intelligent robotics | VisionRobotics | SENT 12-17 |
+| M3 | NTU | CSIE | Prof. Chun-Yi Lee — cylee@csie.ntu.edu.tw | Sim-to-real, DRL | VisionRobotics | SENT 12-17 |
+| M4 | NTU | GIEE | Prof. Shao-Yi Chien — sychien@ntu.edu.tw | Edge-AI vision hardware | VisionRobotics | SENT 12-17 |
+| M5 | NTU | ME | Prof. Han-Pang Huang — hanpang@ntu.edu.tw | LLM robot cognition | AI_LLM | SENT 12-17 |
+| M6 | NTHU | CS | Prof. Shang-Hong Lai — lai@cs.nthu.edu.tw | Defect recognition / anomaly | VisionManufacturing | SENT 12-17 |
+| M7 | NTHU | IEEM | Prof. Chen-Fu Chien — cfchien@mx.nthu.edu.tw | AI for semiconductor mfg | VisionManufacturing | SENT 12-17 |
+| M8 | NYCU | CS | Prof. Wen-Chieh Lin — wclin@cs.nycu.edu.tw | Robot/AV perception | VisionRobotics | SENT 12-17 |
+| M9 | NYCU | IEE | Prof. Jiun-In Guo — jiguo@nycu.edu.tw | Embedded DL, UAV tiny objects (joint at CCU) | VisionRobotics | SENT 12-17 |
+| M10 | NYCU | ME | Prof. Teng-Hu Cheng — tenghu@nycu.edu.tw | UAV autonomy | VisionRobotics | SENT 12-17 |
+
+Next: NCKU + NCHU (helper is collecting), then NTUST, NCU, NSYSU, NTUT; more NTU/NTHU/NYCU AI-chip profs (Chia-Hsiang Yang, Meng-Fan Chang, Tian-Sheuan Chang, etc.).
