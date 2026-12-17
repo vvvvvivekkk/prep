@@ -91,3 +91,25 @@ Every lab will ask about your projects. Re-read your interview-prep PDFs and the
 **Always have ready:** 1-minute intro, why Taiwan, availability (Feb 2027, 3–6 months, final project review online), plan for Fall 2027 MS, and questions for them (what project would I work on? who would supervise me? is the stipend confirmed for 2027?).
 
 **Documents to get now:** official transcript from Anurag (needed by T2, T22) + high-school mark sheets (T22) + Medium-of-Instruction (English) certificate.
+
+## Startup fair & AI-startup outreach (Dec 17, 2026)
+
+**2027 Yourator Career Fair** — Sat 9 Jan 2027, 10:00–17:00, Taipei Expo Park Zhengyan Pavilion (Yuanshan MRT Exit 1). Free; register at yourator.co/events/2027-Yourator-careerfair (not registered yet).
+Booths worth visiting: Foxconn, Pegatron, Qisda, Keyence, iKala, Omnichat, Titansoft, Gaia, PCS, Space Venture. Online-only: Ai3, Profet AI, GliaCloud, OakMega.
+
+| # | Company | Person | Role | Note? | Status |
+|---|---|---|---|---|---|
+| F1 | iKala (fair) | Abby Chen | HR Supervisor / HRBP | Yes (fair booth visit) | Pending |
+| F2 | Appier | Vivien Shih | HR Manager | No | Pending |
+| F3 | Appier | Renee Wu | Global Head of TA | No | Pending |
+| F4 | Profet AI (fair, online) | James Yang | AI Evangelist | No | Pending |
+| F5 | Profet AI | 許立儒 | AI/ML Engineer | No | Pending |
+| F6 | Profet AI | Sherry (Tung-Hsin) Lin | — | No | Pending |
+| F7 | Linker Vision | Giga Lu | AI/ML Eng. Manager | No | Pending |
+| F8 | Linker Vision | Chih-Yuan Lee | ML Engineer (CV) | No | Pending |
+| F9 | Linker Vision | Oleksii Komarov | Sr Data Scientist | No | Pending |
+| F10 | GliaCloud (fair, online) | Rhenz T. | BD Manager | No | Pending |
+| F11 | GliaCloud | Chen Wei Huang | AI Engineer | No | Pending |
+| F12 | GliaCloud | Kissie Laviste | BD Intern (international) | No | Pending |
+
+Next: once accepted, message each one ("happy to connect, would love to meet at the 9 Jan fair / learn about intern roles").
